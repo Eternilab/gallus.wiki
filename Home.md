@@ -20,7 +20,3 @@ Ainsi que sur l'ensemble du corpus documentaire en annexe de l'ensemble de ces d
 * [Guide de bonnes pratiques cryptographiques](https://messervices.cyber.gouv.fr/guides/mecanismes-cryptographiques)
 * [Guide d'homologation](https://www.justice.gouv.fr/sites/default/files/2025-03/Guide-homologation_V2.pdf)
 
- 
-
-***
-<img width="292" height="455" alt="gallus-logo" src="https://github.com/user-attachments/assets/0501cceb-7b62-418b-bdee-7ec9caeddba4" /> Gallus est développé par [ETERNILAB](https://github.com/Eternilab/gallix/wiki/www.eternilab.com)
